@@ -1,0 +1,24 @@
+# Dependencias: podem ser reinstaladas com npm install
+node_modules/
+
+# Arquivo de estudo usado apenas para comparar o HTML
+comparacao.html
+
+# Logs e arquivos temporarios
+*.log
+*.tmp
+*.bak
+
+# Arquivos locais do sistema
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Variaveis de ambiente locais (se forem utilizadas no futuro)
+.env
+.env.*
+!.env.example
+
+# IMPORTANTE: dist/ fica no Git, incluindo o CSS compilado.
+# O professor precisa abrir dist/index.html sem executar npm.
+# package.json, package-lock.json e src/input.css tambem ficam no Git.

@@ -1,0 +1,13 @@
+/* Entrada do Tailwind: edite este arquivo, não o CSS compilado. */
+@import "tailwindcss" source(none);
+
+/* Somente a página da entrega fornece classes para esta compilação. */
+@source "../dist/index.html";
+
+@layer base {
+    /* Identifica o foco para quem navega pelo teclado. */
+    :focus-visible {
+        outline: 3px solid #8b5cf6;
+        outline-offset: 4px;
+    }
+}
