@@ -11,3 +11,19 @@
         outline-offset: 4px;
     }
 }
+
+/* Centraliza os icones dentro de cada botão */
+#btn-notificacoes,
+#btn-menu,
+#btn-adicionar {
+  display: grid;
+  place-items: center;
+}
+
+
+#btn-notificacoes > svg,
+#btn-menu > svg,
+#btn-adicionar > svg { 
+  width: 20px;
+  height: 20px;
+}

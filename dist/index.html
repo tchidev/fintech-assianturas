@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
+    
     <link rel="stylesheet" href="./css/styles.css">
     <title>Projeto Fintech</title>
 </head>
@@ -17,11 +17,14 @@
         </div>
 
         <div class="flex w-full flex-wrap gap-3 sm:w-auto">
-            <button id="btn-notificacoes" type="button" class="flex-1 border-[#808080] bg-transparent sm:flex-initial min-h-11 cursor-pointer rounded-xl border  px-4 py-2.5 font-bold hover:bg-white disabled:cursor-not-allowed disabled:opacity-60">
-                Notificações
+            <button id="btn-notificacoes" type="button" class="flex-1 border-[#808080] bg-transparent sm:flex-initial min-h-11 cursor-pointer rounded-xl border  px-4 py-2.5 font-bold hover:bg-white disabled:cursor-not-allowed disabled:opacity-60" aria-label="Notificações">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-bell preview-icon"><path d="M10.268 21a2 2 0 0 0 3.464 0"/><path d="M3.262 15.326A1 1 0 0 0 4 17h16a1 1 0 0 0 .74-1.673C19.41 13.956 18 12.499 18 8A6 6 0 0 0 6 8c0 4.499-1.411 5.956-2.738 7.326"/></svg>
+                <!-- Notificações -->
             </button>
-            <button id="btn-menu" type="button" class="flex-1 border-[#808080] bg-transparent sm:flex-initial min-h-11 cursor-pointer rounded-xl border  px-4 py-2.5 font-bold hover:bg-white disabled:cursor-not-allowed disabled:opacity-60">
-                Menu
+            <button id="btn-menu" type="button" class="flex-1 border-[#808080] bg-transparent sm:flex-initial min-h-11 cursor-pointer rounded-xl border  px-4 py-2.5 font-bold hover:bg-white disabled:cursor-not-allowed disabled:opacity-60" aria-label="Abrir menu">
+                <!-- sanduiche -->
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-menu preview-icon"><path d="M4 5h16"/><path d="M4 12h16"/><path d="M4 19h16"/></svg>
+                <!-- Menu -->
             </button>
         </div>
     </header>
@@ -32,7 +35,7 @@
         <h1 class="rounded-3xl bg-[#e7e7e7] p-5 text-center text-[26px] font-bold text-[#171717] sm:p-6 sm:text-[30px]"> Assinaturas </h1>
         <p class="mt-4 mb-8 text-center text-[#cccccc]"> Acompanhe seus serviços e gastos recorrentes. </p>
 
-        <!-- 3. Controle de filtro de pesquisa -->
+        <!-- 3. Controle de filtro de pesquisa --> 
         <section aria-labelledby="titulo-filtros" class="mb-6 grid grid-cols-1 gap-5 rounded-3xl bg-[#e7e7e7] p-5 text-[#202020] sm:grid-cols-2 sm:p-6">
             <h2 id="titulo-filtros" class="text-xl font-bold col-span-full mb-0"> Buscar assinaturas </h2>
             
@@ -133,8 +136,9 @@
             </ul>
     
             <!-- 6. ação de cadastrar nova assinatura (botão de +) -->
-             <button id="btn-adicionar" type="button" class="min-h-11 cursor-pointer  border border-[#bdbdbd] px-4 py-2.5 font-bold hover:bg-white disabled:cursor-not-allowed disabled:opacity-60 mx-auto mt-7 block w-full rounded-3xl bg-[#e7e7e7] px-6 py-3.5 text-[#202020] sm:w-auto">
-                Adicionar assinatura
+             <button id="btn-adicionar" type="button" class="min-h-11 cursor-pointer  border border-[#bdbdbd] px-4 py-2.5 font-bold hover:bg-white disabled:cursor-not-allowed disabled:opacity-60 mx-auto mt-7 block w-full rounded-3xl bg-[#e7e7e7] px-6 py-3.5 text-[#202020] sm:w-auto" aria-label="Adicionar assinatura">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-plus preview-icon"><path d="M5 12h14"/><path d="M12 5v14"/></svg>
+                <!-- Adicionar assinatura -->
              </button>
         </section>
     </main>
