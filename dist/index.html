@@ -11,34 +11,47 @@
     <title>Projeto Fintech</title>
 </head>
 
-<body class="min-h-screen bg-[#202020] font-[Inter,Arial,Helvetica,sans-serif] text-[#f5f5f5] leading-normal">
+<body class="min-h-screen bg-linear-to-r from-[#111111] via-[#1c1c1c] to-[#202020] font-[Inter,Arial,Helvetica,sans-serif] text-[#f5f5f5] leading-normal">
     <!-- Cabeçalho da página -->
-    <!-- Tailwind mobile first: classes sem prefixo atendem ao celular; sm: vale a partir de 640px. --><header class="flex flex-col items-start gap-4 border-b-[3px] border-[#808080] bg-[#e7e7e7] p-5 text-[#303030] sm:flex-row sm:items-center sm:justify-between sm:gap-6 sm:px-[5%] sm:py-6">
-        <div>        
-                <p class="text-lg font-bold"> Conta: <span id="numero-conta">12345-6</span></p>
-                <p class="text-lg font-bold"> Agência: <span id="numero-agencia">0001</span></p>
+    <!-- Tailwind mobile first -->
+     <header class="grid grid-cols-[minmax(0,1fr)_auto] items-center gap-2 border-b-[3px] border-white/40 bg-[#e7e7e7]/85 px-3 py-2 text-[#303030] backdrop-blur-sm sm:px-[5%] sm:py-3">
+        <div class="flex min-w-0 items-center gap-3 sm:gap-4">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" class="size-20 shrink-0" aria-hidden="true"><path d="M17.925 20.056a6 6 0 0 0-11.851.001"/><circle cx="12" cy="11" r="4"/><circle cx="12" cy="12" r="10"/></svg>
+            <div class="min-w-0 text-xs leading-5 font-bold wrap-anywhere">
+                <p>Nome: <span id="nome-usuario">Sr Fulano</span></p>
+                <p>Conta: <span id="numero-conta">12345-6</span></p>
+                <p>Agência: <span id="numero-agencia">0001</span></p>
+            </div>
         </div>
 
-        <div class="flex w-full flex-wrap gap-3 sm:w-auto">
-            <button id="btn-notificacoes" type="button" class="flex-1 border-[#808080] bg-transparent sm:flex-initial min-h-11 cursor-pointer rounded-xl border  px-4 py-2.5 font-bold hover:bg-white disabled:cursor-not-allowed disabled:opacity-60" aria-label="Notificações">
-                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-bell preview-icon"><path d="M10.268 21a2 2 0 0 0 3.464 0"/><path d="M3.262 15.326A1 1 0 0 0 4 17h16a1 1 0 0 0 .74-1.673C19.41 13.956 18 12.499 18 8A6 6 0 0 0 6 8c0 4.499-1.411 5.956-2.738 7.326"/></svg>
+        <div class="flex items-center gap-2">
+            <button id="btn-notificacoes" type="button" class=" border-[#808080] bg-transparent min-h-11 cursor-pointer rounded-xl border size-11 font-bold hover:bg-white disabled:cursor-not-allowed disabled:opacity-60" aria-label="Notificações">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-bell preview-icon" aria-hidden="true"><path d="M10.268 21a2 2 0 0 0 3.464 0"/><path d="M3.262 15.326A1 1 0 0 0 4 17h16a1 1 0 0 0 .74-1.673C19.41 13.956 18 12.499 18 8A6 6 0 0 0 6 8c0 4.499-1.411 5.956-2.738 7.326"/></svg>
                 <!-- Notificações -->
             </button>
-            <button id="btn-menu" type="button" class="flex-1 border-[#808080] bg-transparent sm:flex-initial min-h-11 cursor-pointer rounded-xl border  px-4 py-2.5 font-bold hover:bg-white disabled:cursor-not-allowed disabled:opacity-60" aria-label="Abrir menu">
+            <button id="btn-menu" type="button" class=" border-[#808080] bg-transparent min-h-11 cursor-pointer rounded-xl border  size-11 font-bold hover:bg-white disabled:cursor-not-allowed disabled:opacity-60" aria-label="Abrir menu">
                 <!-- sanduiche -->
-                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-menu preview-icon"><path d="M4 5h16"/><path d="M4 12h16"/><path d="M4 19h16"/></svg>
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-menu preview-icon" aria-hidden="true"><path d="M4 5h16"/><path d="M4 12h16"/><path d="M4 19h16"/></svg>
                 <!-- Menu -->
             </button>
         </div>
     </header>
 
+    <!-- Botão voltar -->
+    <button type="button" onclick="history.back()" class="mb-5 mt-4 inline-flex min-h-12 items-center gap-2 rounded-xl border border-white/25 bg-white/10 px-5 py-3 font-bold hover:bg-white/20 text-lg">
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="size-5 shrink-0" aria-hidden="true"><path d="m12 19-7-7 7-7"/><path d="M19 12H5"/></svg>
+        Voltar
+    </button>
+
     <!-- 2. Conteúdo principal -->
-    <main class="mx-auto my-7 w-[calc(100%-2rem)] max-w-[960px] sm:my-14">
+    <main class="mx-auto mt-3 mb-7 w-[calc(100%-2rem)] max-w-[960px] sm:mt-6 sm:mb-14">
+
         <!-- título da área assinaturas -->
         <h1 class="text-center text-[32px] font-bold text-[#f5f5f5] sm:text-[40px]">
             Assinaturas
         </h1>
         <p class="mt-4 mb-8 text-center text-[#cccccc]"> Acompanhe seus serviços e gastos recorrentes. </p>
+
 
         <!-- 3. Controle de filtro de pesquisa --> 
         <section aria-labelledby="titulo-filtros" class="mb-6 grid grid-cols-1 gap-5 rounded-3xl bg-[#e7e7e7] p-5 text-[#202020] sm:grid-cols-2 sm:p-6">
@@ -60,8 +73,32 @@
                 
                 <input type="search" placeholder="Digite o nome do serviço" id="pesquisa" name="pesquisa" class="min-h-[46px] w-full min-w-0 rounded-xl border border-[#888888] bg-white px-3 py-2.5 text-[#202020]">
             </div>
-
         </section>
+
+        <!-- Atalhos para assinaturas -->
+        <div class="mb-6">
+        <details class="group mb-3 rounded-3xl bg-[#e7e7e7] text-[#202020]">
+            <summary class="flex min-h-11 cursor-pointer list-none items-center gap-3 px-5 py-3 font-bold sm:px-6">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="size-5 shrink-0" aria-hidden="true"><path d="M2 9.5a5.5 5.5 0 0 1 9.591-3.676.56.56 0 0 0 .818 0A5.49 5.49 0 0 1 22 9.5c0 2.29-1.5 4-3 5.5l-5.492 5.313a2 2 0 0 1-3 .019L5 15c-1.5-1.5-3-3.2-3-5.5"/></svg>
+                <span class="flex-1">Favoritos</span>
+                <svg class="size-4 shrink-0 transition-transform group-open:rotate-180" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>
+            </summary>
+            <ul class="mx-5 grid list-none gap-1 border-t border-[#bdbdbd] pt-2 pb-3 sm:mx-6">
+                <li><a class="inline-block py-1 underline-offset-4 hover:underline focus-visible:underline" href="#nome-servico-1">Serviço de Streaming</a></li>
+                <li><a class="inline-block py-1 underline-offset-4 hover:underline focus-visible:underline" href="#nome-servico-2">Serviço de Armazenamento</a></li>
+            </ul>
+        </details>
+        <details class="group mb-3 rounded-3xl bg-[#e7e7e7] text-[#202020]">
+            <summary class="flex min-h-11 cursor-pointer list-none items-center gap-3 px-5 py-3 font-bold sm:px-6">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="size-5 shrink-0" aria-hidden="true"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/><path d="M12 7v5l4 2"/></svg>
+                <span class="flex-1">Recentes</span>
+                <svg class="size-4 shrink-0 transition-transform group-open:rotate-180" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>
+            </summary>
+            <ul class="mx-5 grid list-none gap-1 border-t border-[#bdbdbd] pt-2 pb-3 sm:mx-6">
+                <li><a class="inline-block py-1 underline-offset-4 hover:underline focus-visible:underline" href="#nome-servico-1">Serviço de Streaming</a></li>
+            </ul>
+        </details>
+        </div>
 
         <!-- 4. Resumo financeiro -->
         <section aria-labelledby="titulo-resumo" class="mb-6 rounded-3xl bg-[#e7e7e7] p-5 text-center text-[#202020] sm:p-6">
@@ -84,7 +121,7 @@
 
             <ul id="lista-assinaturas" aria-labelledby="titulo-assinaturas" class="m-0 grid list-none gap-5 p-0">  
     
-                <!-- Aqui o JavaScript adiciona ou remove itens -->
+                <!-- Aqui o JavaScript adicionaria ou removeria itens -->
                  <li class="assinatura min-w-0 rounded-3xl bg-[#e7e7e7] p-5 text-[#202020] sm:p-6">
     
                     <!-- primeira assinatura -->
@@ -95,6 +132,13 @@
                             Valor mensal:<strong class="valor-assinatura ml-1 whitespace-nowrap font-bold">R$ 49,90</strong>
                         </p>
     
+                        <div class="col-start-1 flex items-center justify-end gap-2 sm:col-start-2 sm:row-span-2 sm:row-start-1">
+                            <button type="button" class="grid size-11 shrink-0 cursor-pointer place-items-center rounded-xl border border-[#777777] hover:bg-white" aria-label="Favoritar serviço de streaming">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="size-5 shrink-0" aria-hidden="true"><path d="M2 9.5a5.5 5.5 0 0 1 9.591-3.676.56.56 0 0 0 .818 0A5.49 5.49 0 0 1 22 9.5c0 2.29-1.5 4-3 5.5l-5.492 5.313a2 2 0 0 1-3 .019L5 15c-1.5-1.5-3-3.2-3-5.5"/></svg>
+                            </button>
+                            <button type="button" class="btn-remover min-h-11 cursor-pointer rounded-xl border border-[#777777] bg-transparent px-4 py-2.5 font-bold hover:bg-white disabled:cursor-not-allowed disabled:opacity-60" aria-label="Remover assinatura do serviço de streaming">Remover</button>
+                        </div>
+
                         <!-- Abre e fecha sem precisar do JavaScript -->
                          <details class="col-span-full min-w-0 border-t border-[#888888] pt-3">
                             <summary class="min-h-11 cursor-pointer py-2 font-bold">Ver detalhes</summary>
@@ -106,8 +150,7 @@
                                 <time datetime="2026-12-10">10/12/2026</time>
                             </p>
                         </details>
-    
-                        <button type="button" class="btn-remover min-h-11 cursor-pointer rounded-xl border  px-4 py-2.5 font-bold hover:bg-white disabled:cursor-not-allowed disabled:opacity-60 col-start-1 justify-self-start border-[#777777] bg-transparent hover:bg-[#d2d2d2] sm:col-start-2 sm:row-start-1 sm:row-end-3" aria-label="Remover assinatura do serviço de streaming">Remover</button>
+
                     </article>
                 </li>
     
@@ -120,6 +163,13 @@
                             Valor mensal:<strong class="valor-assinatura ml-1 whitespace-nowrap font-bold">R$ 19,90</strong>
                         </p>
     
+                        <div class="col-start-1 flex items-center justify-end gap-2 sm:col-start-2 sm:row-span-2 sm:row-start-1">
+                            <button type="button" class="grid size-11 shrink-0 cursor-pointer place-items-center rounded-xl border border-[#777777] hover:bg-white" aria-label="Favoritar serviço de armazenamento">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="size-5 shrink-0" aria-hidden="true"><path d="M2 9.5a5.5 5.5 0 0 1 9.591-3.676.56.56 0 0 0 .818 0A5.49 5.49 0 0 1 22 9.5c0 2.29-1.5 4-3 5.5l-5.492 5.313a2 2 0 0 1-3 .019L5 15c-1.5-1.5-3-3.2-3-5.5"/></svg>
+                            </button>
+                            <button type="button" class="btn-remover min-h-11 cursor-pointer rounded-xl border border-[#777777] bg-transparent px-4 py-2.5 font-bold hover:bg-white disabled:cursor-not-allowed disabled:opacity-60" aria-label="Remover assinatura do serviço de armazenamento">Remover</button>
+                        </div>
+
                         <!-- Abre e fecha sem precisar do JavaScript -->
                         <!-- <details> cria uma seção colapsável/ área expansével -->
                          <details class="col-span-full min-w-0 border-t border-[#888888] pt-3">
@@ -134,18 +184,31 @@
                                 <time datetime="2026-12-15">15/12/2026</time>
                             </p>
                         </details>
-    
-                        <button type="button" class="btn-remover min-h-11 cursor-pointer rounded-xl border  px-4 py-2.5 font-bold hover:bg-white disabled:cursor-not-allowed disabled:opacity-60 col-start-1 justify-self-start border-[#777777] bg-transparent hover:bg-[#d2d2d2] sm:col-start-2 sm:row-start-1 sm:row-end-3" aria-label="Remover assinatura do serviço de armazenamento">Remover</button>
+
                     </article>
                 </li>
             </ul>
     
             <!-- 6. ação de cadastrar nova assinatura (botão de +) -->
              <button id="btn-adicionar" type="button" class="min-h-14 cursor-pointer  border border-[#bdbdbd] px-4 py-2.5 font-bold hover:bg-white disabled:cursor-not-allowed disabled:opacity-60 mx-auto mt-7 block w-full rounded-3xl bg-[#e7e7e7] px-6 py-3.5 text-[#202020] sm:w-auto" aria-label="Adicionar assinatura">
-                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-plus preview-icon"><path d="M5 12h14"/><path d="M12 5v14"/></svg>
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-plus preview-icon" aria-hidden="true"><path d="M5 12h14"/><path d="M12 5v14"/></svg>
                 <!-- Adicionar assinatura -->
              </button>
         </section>
+
     </main>
+
+    <footer class="mx-auto mb-8 flex justify-end px-4 sm:px-[5%] border-t border-[#e7e7e7] pt-4">
+        <div class="flex flex-col items-start gap-1">
+            <button type="button" class="inline-flex min-h-11 w-full items-center gap-2 rounded-xl px-3 py-2 text-left font-bold hover:bg-white/10">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="size-5 shrink-0" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M9 9.5a3 2.5 0 0 1 6 0c0 2-2 2-3 3.5"/><path d="M12 17h.01"/></svg>
+                Ajuda
+            </button>
+            <button type="button" class="inline-flex min-h-11 w-full items-center gap-2 rounded-xl px-3 py-2 text-left font-bold hover:bg-white/10">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="size-5 shrink-0" aria-hidden="true"><path d="M2.992 16.342a2 2 0 0 1 .094 1.167l-1.065 3.29a1 1 0 0 0 1.236 1.168l3.413-.998a2 2 0 0 1 1.099.092 10 10 0 1 0-4.777-4.719"/></svg>
+                Falar com Chat
+            </button>
+        </div>
+    </footer>
 </body>
 </html>
